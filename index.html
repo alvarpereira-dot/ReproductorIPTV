@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ReproductorTV — Tu TV en vivo, sin límites, en Android y Windows</title>
+  <link rel="icon" type="image/png" href="assets/app_icon.png" />
+  <meta name="description" content="Descarga ReproductorTV gratis para Android y Windows. Reproductor IPTV nativo con motor LibVLC, búsqueda instantánea, soporte Xtream Codes / M3U y envío a Chromecast." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="brand">
+        <img src="assets/app_icon.png" alt="Logo ReproductorTV" class="brand-logo" />
+        <span class="brand-text">Reproductor<strong>TV</strong></span>
+      </a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#ventajas">Ventajas</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#listas-gratis">Listas gratis</a>
+        <a href="#faq">Preguntas</a>
+        <a href="#descargar" class="btn btn-sm btn-primary">Descargar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="badge">
+            <span class="badge-dot"></span>
+            Nuevo lanzamiento • Android &amp; Windows
+          </div>
+          <h1>Tu contenido en vivo, <span class="gradient-text">fluido y sin interrupciones</span></h1>
+          <p class="hero-subtitle">
+            Olvídate de reproductores lentos y complejos. <strong>ReproductorTV</strong> combina la potencia del motor <strong>LibVLC</strong> con una interfaz moderna, búsqueda instantánea y envío directo a <strong>Chromecast</strong>.
+          </p>
+          <div class="hero-actions">
+            <a href="#descargar" class="btn btn-primary btn-lg" data-os="android">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85-.29-.15-.65-.06-.83.22l-1.88 3.24a11.43 11.43 0 00-8.94 0L5.65 5.67c-.19-.28-.54-.37-.83-.22-.3.16-.42.54-.26.85l1.84 3.18C2.92 11.03 1 14.22 1 17.8h22c0-3.58-1.92-6.77-5.4-8.32zM7 15.25a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5zm10 0a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5z"/></svg>
+              Descargar para Android
+            </a>
+            <a href="#descargar" class="btn btn-secondary btn-lg" data-os="windows">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.45L10.94 4.3v7.1H3V5.45zm0 13.1l7.94 1.15v-7.05H3v5.9zm8.87 1.28L21 21v-8.35h-9.13v7.18zm0-15.66v7.23H21V3l-9.13 1.17z"/></svg>
+              Descargar para Windows
+            </a>
+          </div>
+          <div class="trust-row">
+            <span>✓ 100% Nativo</span>
+            <span>✓ Motor LibVLC</span>
+            <span>✓ Chromecast Integrado</span>
+            <span>✓ Xtream &amp; M3U</span>
+          </div>
+        </div>
+
+        <!-- Visual Mockup -->
+        <div class="hero-visual" aria-hidden="true">
+          <div class="mockup-window">
+            <div class="mockup-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="mockup-title">ReproductorTV • En Vivo</span>
+            </div>
+            <div class="mockup-body">
+              <div class="mockup-sidebar">
+                <div class="cat active">📺 Todos</div>
+                <div class="cat">⚽ Deportes</div>
+                <div class="cat">🎬 Cine &amp; Series</div>
+                <div class="cat">📰 Noticias</div>
+                <div class="cat">🎵 Música</div>
+              </div>
+              <div class="mockup-player">
+                <div class="player-screen">
+                  <div class="play-pulse">▶</div>
+                  <div class="player-meta">
+                    <span class="live-pill">● EN VIVO</span>
+                    <span class="channel-name">Stream HD • LibVLC Engine</span>
+                  </div>
+                </div>
+                <div class="mockup-grid">
+                  <div class="ch-card">Canal 1</div>
+                  <div class="ch-card">Canal 2</div>
+                  <div class="ch-card">Canal 3</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Virtudes y Ventajas -->
+    <section id="ventajas" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">¿Por qué elegir ReproductorTV?</span>
+          <h2>Diseñado para disfrutar, no para configurar</h2>
+          <p>Cada detalle está pensado para ofrecerte velocidad, estabilidad y comodidad desde el primer segundo.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon">⚡</div>
+            <h3>Motor LibVLC de alto rendimiento</h3>
+            <p>Reproducción estable y fluida incluso en conexiones exigentes. Compatible con prácticamente cualquier formato de streaming sin necesidad de códecs externos.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🔍</div>
+            <h3>Búsqueda instantánea en tiempo real</h3>
+            <p>Gracias a su base de datos local optimizada, encuentra cualquier canal entre miles de opciones en milisegundos mientras escribes.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">📡</div>
+            <h3>Compatible con Xtream Codes y M3U</h3>
+            <p>Ingresa tu servidor, usuario y contraseña una sola vez. La app organiza automáticamente tus categorías y canales de forma limpia.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">📺</div>
+            <h3>Envío a Chromecast con un toque</h3>
+            <p>¿Prefieres verlo en la pantalla grande? Envía tu transmisión directamente desde tu celular Android a tu televisor con Chromecast integrado.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🎨</div>
+            <h3>Interfaz moderna y sin distracciones</h3>
+            <p>Navegación intuitiva por categorías y cuadrícula visual. Diseñada para que encuentres lo que quieres ver en segundos, sin menús confusos.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">💻</div>
+            <h3>Multiplataforma: Android y Windows</h3>
+            <p>Lleva tus canales en el bolsillo con la app nativa para Android o disfruta desde la comodidad de tu PC con la versión optimizada para Windows.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capturas de pantalla -->
+    <section id="capturas" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Vista previa</span>
+          <h2>Así se ve ReproductorTV en acción</h2>
+          <p>Interfaz limpia, organización por categorías y reproducción fluida con motor LibVLC.</p>
+        </div>
+
+        <div class="screenshots-grid">
+          <figure class="screenshot-card">
+            <img src="assets/chromecast_tv_inicio.png" alt="ReproductorTV en Chromecast mostrando canales, categorías y reproductor integrado" loading="lazy" />
+            <figcaption><strong>TV en Vivo y Categorías:</strong> explora tus canales con banderas por país y reproducción integrada en pantalla.</figcaption>
+          </figure>
+
+          <figure class="screenshot-card">
+            <img src="assets/chromecast_reproductor.png" alt="ReproductorTV en pantalla completa con barra EPG y Timeshift" loading="lazy" />
+            <figcaption><strong>Pantalla Completa y Timeshift:</strong> guía EPG del programa actual y barra compacta para pausar o retroceder en vivo.</figcaption>
+          </figure>
+
+          <figure class="screenshot-card">
+            <img src="assets/chromecast_config_iptv.png" alt="Ventana de configuración IPTV y perfiles en ReproductorTV" loading="lazy" />
+            <figcaption><strong>Configuración IPTV y Nube:</strong> gestiona tus listas M3U / Xtream Codes y sincroniza un único archivo en Google Drive u OneDrive.</figcaption>
+          </figure>
+
+          <figure class="screenshot-card">
+            <img src="assets/chromecast_qr_nube.png" alt="Vinculación rápida mediante código QR desde el celular hacia la TV" loading="lazy" />
+            <figcaption><strong>Vinculación por QR:</strong> conecta tu TV o Chromecast escaneando el código desde el celular sin escribir contraseñas con el control remoto.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de Descargas -->
+    <section id="descargar" class="section download-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Descarga Oficial</span>
+          <h2>Elige tu plataforma y empieza hoy</h2>
+          <p>Instalación rápida, segura y lista para usar con tus propias listas o accesos.</p>
+        </div>
+
+        <div class="download-grid">
+          <!-- Android Card -->
+          <div class="download-card" id="card-android">
+            <div class="platform-badge">Móvil &amp; Tablet</div>
+            <div class="platform-header">
+              <div class="platform-icon android-bg">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85-.29-.15-.65-.06-.83.22l-1.88 3.24a11.43 11.43 0 00-8.94 0L5.65 5.67c-.19-.28-.54-.37-.83-.22-.3.16-.42.54-.26.85l1.84 3.18C2.92 11.03 1 14.22 1 17.8h22c0-3.58-1.92-6.77-5.4-8.32zM7 15.25a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5zm10 0a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5z"/></svg>
+              </div>
+              <div>
+                <h3>ReproductorTV para Android</h3>
+                <p class="version-meta" id="android-version-meta">Versión 1.0 (Compilación 1) • Archivo .APK • Android 8.0+</p>
+              </div>
+            </div>
+            <ul class="platform-specs">
+              <li>✓ Interfaz Jetpack Compose ultra fluida</li>
+              <li>✓ Soporte nativo para Chromecast</li>
+              <li>✓ Búsqueda instantánea offline/online</li>
+            </ul>
+            <a href="downloads/ReproductorTV-Android.apk" download class="btn btn-primary btn-block download-btn" data-platform="Android">
+              Descargar APK para Android
+            </a>
+          </div>
+
+          <!-- Windows Card -->
+          <div class="download-card" id="card-windows">
+            <div class="platform-badge">PC &amp; Laptop</div>
+            <div class="platform-header">
+              <div class="platform-icon windows-bg">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.45L10.94 4.3v7.1H3V5.45zm0 13.1l7.94 1.15v-7.05H3v5.9zm8.87 1.28L21 21v-8.35h-9.13v7.18zm0-15.66v7.23H21V3l-9.13 1.17z"/></svg>
+              </div>
+              <div>
+                <h3>ReproductorTV para Windows</h3>
+                <p class="version-meta" id="windows-version-meta">Versión 1.0.18 (Compilación 18) • Instalador .EXE • Windows 10/11</p>
+              </div>
+            </div>
+            <ul class="platform-specs">
+              <li>✓ Optimizado para pantallas grandes</li>
+              <li>✓ Reproducción estable con LibVLC</li>
+              <li>✓ Cambio rápido de categorías y canales</li>
+            </ul>
+            <a href="downloads/ReproductorTV-Windows.exe" download class="btn btn-secondary btn-block download-btn" data-platform="Windows">
+              Descargar para Windows
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cómo funciona -->
+    <section id="como-funciona" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Simple y rápido</span>
+          <h2>Empieza a ver en 3 pasos</h2>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">01</span>
+            <h3>Descarga e instala</h3>
+            <p>Elige la versión para tu celular Android o tu computadora con Windows e instálala en segundos.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">02</span>
+            <h3>Conecta tu acceso</h3>
+            <p>Ingresa la URL de tu servidor, usuario y contraseña (Xtream Codes / M3U) en la pantalla de configuración.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">03</span>
+            <h3>¡Listo para disfrutar!</h3>
+            <p>Explora tus categorías, busca cualquier canal al instante o envíalo a tu TV con Chromecast.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Listas Gratuitas y Legales -->
+    <section id="listas-gratis" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Contenido abierto</span>
+          <h2>Listas IPTV gratuitas y legales para empezar</h2>
+          <p>Copia cualquiera de estas listas de código abierto con canales públicos en vivo y pégala en ReproductorTV.</p>
+        </div>
+
+        <div class="playlists-grid">
+          <div class="playlist-card">
+            <div class="playlist-top">
+              <span class="playlist-tag">En Español</span>
+              <h3>IPTV-org (Español)</h3>
+              <p>Selección comunitaria de canales públicos y gratuitos en idioma español de todo el mundo.</p>
+            </div>
+            <div class="playlist-url-box">
+              <code>https://iptv-org.github.io/iptv/languages/spa.m3u</code>
+              <button class="btn btn-sm btn-primary copy-url-btn" data-url="https://iptv-org.github.io/iptv/languages/spa.m3u">Copiar</button>
+            </div>
+          </div>
+
+          <div class="playlist-card">
+            <div class="playlist-top">
+              <span class="playlist-tag">Global</span>
+              <h3>IPTV-org (Mundial)</h3>
+              <p>Miles de canales públicos internacionales organizados por país y categoría.</p>
+            </div>
+            <div class="playlist-url-box">
+              <code>https://iptv-org.github.io/iptv/index.m3u</code>
+              <button class="btn btn-sm btn-primary copy-url-btn" data-url="https://iptv-org.github.io/iptv/index.m3u">Copiar</button>
+            </div>
+          </div>
+
+          <div class="playlist-card">
+            <div class="playlist-top">
+              <span class="playlist-tag">TDT en abierto</span>
+              <h3>TDTChannels TV</h3>
+              <p>Proyecto colaborativo con emisiones oficiales y gratuitas de televisión en abierto.</p>
+            </div>
+            <div class="playlist-url-box">
+              <code>https://www.tdtchannels.com/lists/tv.m3u8</code>
+              <button class="btn btn-sm btn-primary copy-url-btn" data-url="https://www.tdtchannels.com/lists/tv.m3u8">Copiar</button>
+            </div>
+          </div>
+
+          <div class="playlist-card">
+            <div class="playlist-top">
+              <span class="playlist-tag">Radio</span>
+              <h3>TDTChannels Radio</h3>
+              <p>Emisoras de radio públicas y gratuitas listas para reproducir.</p>
+            </div>
+            <div class="playlist-url-box">
+              <code>https://www.tdtchannels.com/lists/radio.m3u8</code>
+              <button class="btn btn-sm btn-primary copy-url-btn" data-url="https://www.tdtchannels.com/lists/radio.m3u8">Copiar</button>
+            </div>
+          </div>
+        </div>
+
+        <p class="legal-disclaimer">
+          <strong>Aviso legal:</strong> ReproductorTV es únicamente un reproductor multimedia y no aloja, retransmite ni controla ningún flujo de video. Los enlaces listados arriba pertenecen a proyectos externos de código abierto que recopilan exclusivamente señales públicas y de libre acceso.
+        </p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section faq-section">
+      <div class="container faq-container">
+        <div class="section-header">
+          <span class="eyebrow">Dudas frecuentes</span>
+          <h2>Preguntas Frecuentes</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>¿ReproductorTV incluye canales o contenido propio?</span>
+              <span class="faq-arrow">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>No. ReproductorTV es un reproductor multimedia nativo. Debes ingresar tus propias credenciales de servidor (Xtream Codes) o listas M3U para reproducir tu contenido.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>¿Cómo instalo el archivo APK en Android?</span>
+              <span class="faq-arrow">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Descarga el archivo <code>ReproductorTV-Android.apk</code>, ábrelo desde tus notificaciones o gestor de archivos y, si tu teléfono lo solicita, permite la instalación desde fuentes desconocidas para tu navegador.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>¿Mis credenciales están seguras?</span>
+              <span class="faq-arrow">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Sí. Tus datos de acceso y la lista de canales se almacenan localmente en tu dispositivo para ofrecerte búsqueda instantánea y privacidad total.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© 2026 <strong>ReproductorTV</strong>. Todos los derechos reservados.</p>
+      <div class="footer-links">
+        <a href="#ventajas">Ventajas</a>
+        <a href="#descargar">Descargar</a>
+        <a href="#faq">Preguntas</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast de notificación -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

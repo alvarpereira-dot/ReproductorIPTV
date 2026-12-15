@@ -1,0 +1,10 @@
+{
+  "android": {
+    "version": "1.0",
+    "build": 1
+  },
+  "windows": {
+    "version": "1.0.18",
+    "build": 18
+  }
+}
