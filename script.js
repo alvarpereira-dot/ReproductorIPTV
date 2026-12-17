@@ -83,7 +83,7 @@ document.addEventListener('DOMContentLoaded', () => {
         androidMeta.textContent = `Versión ${data.android.version} (Compilación ${data.android.build}) • Archivo .APK • Android 8.0+`;
       }
       if (windowsMeta && data.windows) {
-        windowsMeta.textContent = `Versión ${data.windows.version} (Compilación ${data.windows.build}) • Instalador .EXE • Windows 10/11`;
+        windowsMeta.textContent = `Versión ${data.windows.version} (Compilación ${data.windows.build}) • Instalador .MSI • Windows 10/11`;
       }
     })
     .catch(() => {});
